@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "chime-alarm"
+version = "1.0.0"
+description = "Chime - a friendly alarm clock for your terminal"
+readme = "README.md"
+requires-python = ">=3.9"
+dependencies = []
+classifiers = [
+    "Environment :: Console",
+    "Programming Language :: Python :: 3",
+    "Operating System :: OS Independent",
+]
+
+[project.scripts]
+chime = "alarm_clock.cli:main"
+
+[tool.setuptools]
+packages = ["alarm_clock"]
